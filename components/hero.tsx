@@ -16,7 +16,7 @@ export function Hero() {
             <span className="text-accent mr-2">●</span> Announcing Seed Series A Funding
           </Badge>
 
-          <h1 className="text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-10 text-pretty">
+          <h1 className="text-6xl md:text-8xl font-bold tracking-tighter leading-[1.1] mb-10 text-pretty">
             Fixed Income Intelligence <br />
             <span className="text-accent">for Wealth Platforms.</span>
           </h1>
