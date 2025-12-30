@@ -35,7 +35,7 @@ export function Navbar() {
           </Link>
           <div className="h-4 w-px bg-border" />
           <Link href="#contact">
-            <Button variant="primary" size="sm" className="font-bold">
+            <Button variant="default" size="sm" className="font-bold">
               Request Access
             </Button>
           </Link>

@@ -68,7 +68,7 @@ export function Contact() {
               />
             </div>
             <Button
-              size="xl"
+              size="lg"
               className="w-full bg-accent hover:bg-accent/90 text-white font-bold h-16 rounded-xl text-lg mt-4"
             >
               Submit Request

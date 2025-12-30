@@ -27,10 +27,10 @@ export function Hero() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-            <Button size="xl" className="rounded-full px-10 text-lg font-bold shadow-lg shadow-accent/20">
+            <Button size="lg" className="rounded-full px-10 text-lg font-bold shadow-lg shadow-accent/20">
               Request Access <ChevronRight className="ml-2 h-5 w-5" />
             </Button>
-            <Button variant="ghost" size="xl" className="font-bold text-muted-foreground hover:text-primary">
+            <Button variant="ghost" size="lg" className="font-bold text-muted-foreground hover:text-primary">
               View platform overview
             </Button>
           </div>
