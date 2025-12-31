@@ -17,21 +17,36 @@ export function Contact() {
             <p className="text-xl text-primary-foreground/70 mb-10 leading-relaxed max-w-md">
               Schedule a technical consultation with our engineering team to explore your data's potential.
             </p>
-            <div className="flex items-center gap-6">
-              <div className="flex -space-x-3">
-                {[1, 2, 3].map((i) => (
-                  <div
-                    key={i}
-                    className="w-12 h-12 rounded-full border-2 border-primary bg-secondary flex items-center justify-center overflow-hidden"
-                  >
+            <div className="flex flex-col gap-6">
+              <p className="text-sm font-bold tracking-tight text-primary-foreground/80">Talk to our data experts</p>
+              <div className="flex gap-8">
+                <div className="team-expert-card">
+                  <div className="team-expert-avatar">
                     <img
-                      src={`/professional-.jpg?height=48&width=48&query=professional-${i}`}
-                      alt="Team member"
+                      src="/somnath.webp"
+                      alt="Somnath - Tech Team Lead"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
-                ))}
+                  <div className="team-expert-info">
+                    <span className="team-expert-name">Somnath</span>
+                    <span className="team-expert-role">Tech Team Lead, TCS</span>
+                  </div>
+                </div>
+                <div className="team-expert-card">
+                  <div className="team-expert-avatar">
+                    <img
+                      src="/soumyodeep.webp"
+                      alt="Soumyodeep - Full Stack Developer"
+                      className="w-full h-full object-cover object-top"
+                    />
+                  </div>
+                  <div className="team-expert-info">
+                    <span className="team-expert-name">Soumyodeep</span>
+                    <span className="team-expert-role">Full Stack Developer</span>
+                  </div>
+                </div>
               </div>
-              <p className="text-sm font-bold tracking-tight">Talk to our data experts</p>
             </div>
           </div>
 

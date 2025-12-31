@@ -5,7 +5,8 @@
 
 :root {
   /* Updated to a premium light-mode palette with layered blues */
-  --background: oklch(0.99 0.005 250); /* Subtle off-white with blue hint */
+  --background: oklch(0.99 0.005 250);
+  /* Subtle off-white with blue hint */
   --foreground: oklch(0.15 0.04 250);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.15 0.04 250);
@@ -129,7 +130,115 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground antialiased;
   }
+}
+
+/* Team Expert Cards */
+.team-expert-card {
+  @apply flex flex-col items-center text-center;
+}
+
+.team-expert-avatar {
+  @apply w-30 h-30 rounded-full border-4 border-accent bg-secondary overflow-hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-expert-avatar:hover {
+  transform: scale(1.1) translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+.team-expert-avatar img {
+  transition: transform 0.3s ease;
+}
+
+.team-expert-avatar:hover img {
+  transform: scale(1.05);
+}
+
+.team-expert-info {
+  @apply mt-3 flex flex-col gap-0.5;
+}
+
+.team-expert-name {
+  @apply text-sm font-bold text-primary-foreground;
+}
+
+.team-expert-role {
+  @apply text-xs text-primary-foreground/60 max-w-[120px] leading-tight;
+}
+
+/* Product Cards */
+.product-card {
+  @apply p-8 rounded-2xl bg-background border border-border/50 shadow-sm;
+  @apply transition-all duration-300 ease-out;
+}
+
+.product-card:hover {
+  @apply border-accent/30 shadow-lg;
+  transform: translateY(-4px);
+}
+
+.product-icon-wrapper {
+  @apply w-14 h-14 rounded-xl flex items-center justify-center mb-6;
+}
+
+.product-feature {
+  @apply flex items-center gap-3 text-sm text-foreground/80;
+}
+
+.product-feature-dot {
+  @apply w-1.5 h-1.5 rounded-full bg-accent;
+}
+
+.product-description {
+  @apply text-muted-foreground mb-6 min-h-[3rem] leading-relaxed;
+}
+
+.product-btn {
+  @apply font-semibold text-foreground/70 transition-all duration-200;
+  @apply px-5 py-2.5 rounded-lg;
+  @apply bg-muted/50 border border-border/50;
+  @apply shadow-sm;
+  @apply hover:bg-accent/10 hover:border-accent/30 hover:text-accent hover:shadow-md;
+}
+
+/* Product Detail Sections */
+.product-detail-section {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.5s ease-out, opacity 0.3s ease-out, margin-top 0.3s ease-out;
+}
+
+.product-detail-open {
+  max-height: 1000px;
+  opacity: 1;
+  margin-top: 2rem;
+}
+
+.product-detail-content {
+  @apply max-w-5xl mx-auto p-8 md:p-12 rounded-3xl bg-background border border-border/50;
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.1);
+}
+
+.product-detail-header {
+  @apply flex items-start gap-6 pb-8 border-b border-border/50;
+}
+
+.product-detail-card {
+  @apply p-6 rounded-xl bg-muted/30 border border-border/30;
+}
+
+.product-detail-icon {
+  @apply w-12 h-12 rounded-lg flex items-center justify-center mb-4;
+}
+
+.product-detail-feature {
+  @apply flex items-center gap-3 text-sm text-foreground/80;
 }
